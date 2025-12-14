@@ -1,2 +1,2 @@
 # GLOD-RIS
-This project will be available soon.
+The code will be open-sourced soon.
